@@ -1,0 +1,27 @@
+# Git
+.git
+.gitignore
+
+# Данные
+data/
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Документация и служебные файлы
+README.md
+docs/
+*.md
+
+# ОС
+.DS_Store
+Thumbs.db
