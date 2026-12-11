@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    environment:
+      - DISPLAY=${DISPLAY:-:0}
+      - BOOKS_DB=/app/data/books.db
+    volumes:
+      - ./data:/app/data
+      - /tmp/.X11-unix:/tmp/.X11-unix:ro
+    restart: unless-stopped
